@@ -2,12 +2,7 @@
 
 ### <code>The Cipher Stack</code>
 
-<table>
-<tr>
-<td><img src="./hxni-ascii.svg" width="370" /></td>
-<td><img src="./info-card.svg" width="490" /></td>
-</tr>
-</table>
+<img src="./info-card.svg" width="560" />
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0d0d,100:D4AF37&height=160&section=header&text=SKRT7&fontColor=D4AF37&fontSize=52&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Discord%20Tooling&descAlignY=58&descColor=c9c9c9" width="100%" />
 
@@ -16,7 +11,7 @@
 <img src="https://img.shields.io/badge/location-Morocco-0d0d0d?style=flat&labelColor=D4AF37" alt="Location: Morocco" />
 
 <a href="https://s.skrt7.workers.dev/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=D4AF37&center=true&vCenter=true&width=600&lines=Code+is+the+closest+thing+we+have+to+magic.;Ship+small%2C+ship+often.;Automate+everything+that+repeats.;Building+tools+for+Discord%2C+one+worker+at+a+time." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=D4AF37&center=true&vCenter=true&width=700&lines=Code+is+the+closest+thing+to+magic.;Ship+small%2C+ship+often.;Automate+what+repeats.;Discord+tools%2C+one+worker+at+a+time." alt="Typing SVG" />
 </a>
 
 </div>
@@ -34,11 +29,10 @@
 ### <code>Featured Project</code>
 
 <div align="center">
-<a href="https://github.com/SKRT7-0day/S">
-  <img src="https://opengraph.githubassets.com/1/SKRT7-0day/S" width="480" alt="S project preview" />
-</a>
-<br />
-<b>S</b> — <a href="https://github.com/SKRT7-0day/S">github.com/SKRT7-0day/S</a>
+<a href="https://s.skrt7.workers.dev/"><img src="https://img.shields.io/badge/SKRT7-live_site-D4AF37?style=for-the-badge&logo=cloudflare&logoColor=0d0d0d" alt="SKRT7 live site" /></a>
+<a href="https://github.com/SKRT7-0day/S"><img src="https://img.shields.io/badge/source-GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=D4AF37" alt="Source on GitHub" /></a>
+<br /><br />
+<b>SKRT7</b> — my bio site with a free Discord server directory, comments wall, Survival Arena game and science corner. Built with plain HTML/CSS/JS on Cloudflare Workers, accounts by Supabase.
 </div>
 ---
 
